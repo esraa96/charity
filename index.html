@@ -22,9 +22,9 @@
                             gold: '#c1912c',
                             'light-gold': '#d4a84a',
                             'dark-gold': '#a67d1f',
-                            black: '#221f20',
-                            gray: '#414142',
-                            ink: '#323332',
+                            black: '#1a1a1a',
+                            gray: '#2a2a2a',
+                            ink: '#1a1a1a',
                         }
                     },
                     fontFamily: {
@@ -58,9 +58,9 @@
 
     <!-- Header -->
     <header class="header sticky top-0 z-50 bg-gray-50/90 backdrop-blur-md border-b border-gray-100">
-        <div class="container mx-auto max-w-7xl px-4 flex items-center justify-between py-4">
+        <div class="container mx-auto max-w-7xl px-4 flex items-center justify-between py-2">
             <a href="index.html" class="flex items-center gap-3 group">
-                <img src="assets/images/IMG-20250828-WA0004.jpg" alt="شعار الجمعية" class="h-20 w-auto group-hover:scale-105 transition-transform">
+                <img src="assets/images/IMG-20250828-WA0003.png" alt="شعار الجمعية" class="h-16 w-auto group-hover:scale-105 transition-transform">
             </a>
 
             <button id="navToggle" class="md:hidden inline-flex items-center justify-center w-12 h-12 rounded-lg border border-gray-200 hover:bg-gray-50 transition-colors">
@@ -181,12 +181,7 @@
             </div>
         </div>
         
-        <!-- Scroll Indicator -->
-        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10">
-            <div class="animate-bounce">
-                <i class="fas fa-chevron-down text-white/70 text-2xl hover:text-brand-gold transition-colors cursor-pointer"></i>
-            </div>
-        </div>
+       
         
         <!-- Floating Elements -->
         <div class="absolute top-20 right-20 w-20 h-20 bg-brand-gold/20 rounded-full animate-bounce-slow hidden lg:block"></div>
@@ -273,52 +268,52 @@
     </section>
 
     <!-- Stats Section -->
-    <section id="stats" class="py-20 bg-gradient-to-r from-brand-gold to-brand-light-gold relative overflow-hidden">
-        <div class="absolute inset-0 bg-black/10"></div>
+    <section id="stats" class="py-20 bg-gradient-to-br from-slate-800 via-slate-900 to-slate-800 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-blue-900/20 to-purple-900/20"></div>
         <div class="container mx-auto max-w-7xl px-4 relative z-10">
             <div class="text-center mb-16">
                 <h2 class="text-4xl font-extrabold text-white mb-4">إنجازاتنا بالأرقام</h2>
-                <p class="text-xl text-white/90">نفخر بما حققناه في خدمة ضيوف الرحمن</p>
+           
             </div>
             
             <div class="stagger-container grid grid-cols-2 lg:grid-cols-4 gap-8">
                 <div class="stagger-item text-center">
-                    <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-8 hover:bg-white/30 transition-all duration-300">
-                        <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 hover:bg-white/20 transition-all duration-300 border border-white/20">
+                        <div class="w-20 h-20 bg-gradient-to-br from-blue-500/30 to-purple-500/30 rounded-full flex items-center justify-center mx-auto mb-4 border border-white/20">
                             <i class="fas fa-utensils text-white text-3xl"></i>
                         </div>
                         <div class="counter text-5xl font-extrabold text-white mb-2" data-target="5000000">0</div>
-                        <div class="text-white/90 font-medium">وجبة مقدّمة</div>
+                        <div class="text-gray-200 font-medium">وجبة مقدّمة</div>
                     </div>
                 </div>
                 
                 <div class="stagger-item text-center">
-                    <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-8 hover:bg-white/30 transition-all duration-300">
-                        <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 hover:bg-white/20 transition-all duration-300 border border-white/20">
+                        <div class="w-20 h-20 bg-gradient-to-br from-green-500/30 to-teal-500/30 rounded-full flex items-center justify-center mx-auto mb-4 border border-white/20">
                             <i class="fas fa-users text-white text-3xl"></i>
                         </div>
                         <div class="counter text-5xl font-extrabold text-white mb-2" data-target="300000">0</div>
-                        <div class="text-white/90 font-medium">حاج تمت خدمته</div>
+                        <div class="text-gray-200 font-medium">حاج تمت خدمته</div>
                     </div>
                 </div>
                 
                 <div class="stagger-item text-center">
-                    <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-8 hover:bg-white/30 transition-all duration-300">
-                        <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 hover:bg-white/20 transition-all duration-300 border border-white/20">
+                        <div class="w-20 h-20 bg-gradient-to-br from-orange-500/30 to-red-500/30 rounded-full flex items-center justify-center mx-auto mb-4 border border-white/20">
                             <i class="fas fa-user-tie text-white text-3xl"></i>
                         </div>
                         <div class="counter text-5xl font-extrabold text-white mb-2" data-target="500">0</div>
-                        <div class="text-white/90 font-medium">فريق عمل</div>
+                        <div class="text-gray-200 font-medium">فريق عمل</div>
                     </div>
                 </div>
                 
                 <div class="stagger-item text-center">
-                    <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-8 hover:bg-white/30 transition-all duration-300">
-                        <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 hover:bg-white/20 transition-all duration-300 border border-white/20">
+                        <div class="w-20 h-20 bg-gradient-to-br from-purple-500/30 to-pink-500/30 rounded-full flex items-center justify-center mx-auto mb-4 border border-white/20">
                             <i class="fas fa-handshake text-white text-3xl"></i>
                         </div>
                         <div class="counter text-5xl font-extrabold text-white mb-2" data-target="48">0</div>
-                        <div class="text-white/90 font-medium">جهة متعاقدة</div>
+                        <div class="text-gray-200 font-medium">جهة متعاقدة</div>
                     </div>
                 </div>
             </div>

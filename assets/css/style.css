@@ -2,10 +2,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap');
 
 :root {
-  --brand-gold: #c1912c;
-  --brand-black: #221f20;
-  --brand-gray: #414142;
-  --brand-ink: #323332;
+  --brand-gold: #b87f04;
+  --brand-black: #1a1a1a;
+  --brand-gray: #2a2a2a;
+  --brand-ink: #1a1a1a;
   --brand-light-gold: #d4a84a;
   --brand-dark-gold: #a67d1f;
   --shadow-light: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
@@ -68,9 +68,14 @@ html {
 
 /* Header Animations */
 .header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
   backdrop-filter: blur(10px);
   transition: all 0.3s ease;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  height: auto;
+  min-height: 80px;
 }
 
 .header.scrolled {
