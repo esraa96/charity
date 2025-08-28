@@ -487,3 +487,29 @@ html {
   }
 }
 
+
+/* Dark Cards with White Text */
+.card-dark {
+  background: linear-gradient(135deg, var(--brand-black), var(--brand-ink));
+  color: white;
+}
+
+.card-dark h3,
+.card-dark h4,
+.card-dark .font-bold {
+  color: white !important;
+}
+
+.card-dark p,
+.card-dark .text-brand-gray {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.card-dark .text-brand-gold {
+  color: var(--brand-gold) !important;
+}
+
+.card-dark:hover {
+  background: linear-gradient(135deg, var(--brand-ink), var(--brand-black));
+}
+
