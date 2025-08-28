@@ -99,14 +99,26 @@ class ChartityWebsite {
     const updateCounter = () => {
       current += increment;
       if (current < target) {
-        element.textContent = Math.floor(current).toLocaleString('ar-SA');
+        // Format numbers in English with appropriate suffixes
+        element.textContent = this.formatNumber(Math.floor(current));
         requestAnimationFrame(updateCounter);
       } else {
-        element.textContent = target.toLocaleString('ar-SA');
+        element.textContent = this.formatNumber(target);
       }
     };
 
     updateCounter();
+  }
+
+  // Format numbers with English digits and appropriate suffixes
+  formatNumber(num) {
+    if (num >= 1000000) {
+      return (num / 1000000).toFixed(1).replace('.0', '') + 'M+';
+    } else if (num >= 1000) {
+      return (num / 1000).toFixed(0) + 'K+';
+    } else {
+      return num.toString();
+    }
   }
 
   // Parallax Effect
